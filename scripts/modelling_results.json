@@ -1,0 +1,947 @@
+{
+ "versions": {
+  "processed": {
+   "shape": [
+    11227,
+    28
+   ],
+   "hospitals": 50,
+   "hipe_codes": 45,
+   "groups": 7,
+   "months": 82,
+   "year_counts": {
+    "2019": 1544,
+    "2020": 1533,
+    "2021": 1483,
+    "2022": 1635,
+    "2023": 1636,
+    "2024": 1757,
+    "2025": 1639
+   }
+  },
+  "updated": {
+   "shape": [
+    11227,
+    19
+   ],
+   "hospitals": 50
+  },
+  "feature_engineered": {
+   "shape": [
+    10696,
+    44
+   ],
+   "hospitals": 50,
+   "year_counts": {
+    "2019": 1154,
+    "2020": 1521,
+    "2021": 1400,
+    "2022": 1629,
+    "2023": 1633,
+    "2024": 1738,
+    "2025": 1621
+   }
+  },
+  "processed_vs_updated_identical_keys": true,
+  "processed_snapshot_sums_by_casetype": {
+   "IPDC": 5866053,
+   "OP": 48907398
+  },
+  "updated_snapshot_sums_by_casetype": {
+   "IPDC": 5866053,
+   "OP": 48907398
+  }
+ },
+ "ingestion_2025": {
+  "op_rows": 855,
+  "ipdc_rows": 784,
+  "archive_months_2025": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "processed_2025_rows": 1639,
+  "keys_in_both": 1639,
+  "keys_only_in_2025_files": 0,
+  "keys_only_in_processed_2025": 0,
+  "total_value_mismatches_on_shared_keys": 0,
+  "band_value_mismatches_on_shared_keys": 0,
+  "only_in_2025_files_sample": [],
+  "only_in_processed_sample": []
+ },
+ "hipe_shared": {
+  "102": [
+   "Naas General Hospital",
+   "National Maternity Hospital (Holles Street)"
+  ],
+  "501": [
+   "Sligo University Hospital",
+   "Small Volume Hospitals"
+  ],
+  "602": [
+   "Kilcreene Regional Orthopaedic Hospital",
+   "Lourdes Orthopaedic Hospital Kilcreene"
+  ],
+  "955": [
+   "Cappagh National Orthopaedic Hospital",
+   "National Orthopaedic Hospital Cappagh"
+  ],
+  "1270": [
+   "Tallaght University Hospital",
+   "Tipperary University Hospital"
+  ]
+ },
+ "small_volume_hospitals": {
+  "rows": 64,
+  "hipe": [
+   501
+  ],
+  "groups": [
+   "Saolta University Health Care Group"
+  ],
+  "years": [
+   2021,
+   2022,
+   2023
+  ],
+  "case_types": [
+   "IPDC",
+   "OP"
+  ],
+  "adult_child": [
+   "Child"
+  ]
+ },
+ "calendar": {
+  "first_month": "2019-01",
+  "last_month": "2025-11",
+  "distinct_months_present": 82,
+  "months_missing_entirely": [
+   "2021-06"
+  ]
+ },
+ "sql_replication": {
+  "staging_rows": 11227,
+  "dim_hospital_rows": 50,
+  "fact_rows_join_on_hipe_name_group": 11227,
+  "rate_columns_are_already_percent": {
+   "long_wait_rate_min": 0.0,
+   "long_wait_rate_max": 100.0,
+   "severe_delay_rate_max": 85.714
+  },
+  "q1_by_year": [
+   {
+    "year": 2019,
+    "records": 1544,
+    "sum_of_monthly_snapshots_not_unique_patients": 7146570,
+    "avg_long_wait_pct": 17.74,
+    "avg_severe_delay_pct": 9.62,
+    "avg_normalized_pressure": 1.647,
+    "high_pressure_records": 433
+   },
+   {
+    "year": 2020,
+    "records": 1533,
+    "sum_of_monthly_snapshots_not_unique_patients": 7589590,
+    "avg_long_wait_pct": 22.74,
+    "avg_severe_delay_pct": 11.96,
+    "avg_normalized_pressure": 1.82,
+    "high_pressure_records": 662
+   },
+   {
+    "year": 2021,
+    "records": 1483,
+    "sum_of_monthly_snapshots_not_unique_patients": 7743754,
+    "avg_long_wait_pct": 27.27,
+    "avg_severe_delay_pct": 15.98,
+    "avg_normalized_pressure": 1.89,
+    "high_pressure_records": 728
+   },
+   {
+    "year": 2022,
+    "records": 1635,
+    "sum_of_monthly_snapshots_not_unique_patients": 8391492,
+    "avg_long_wait_pct": 18.84,
+    "avg_severe_delay_pct": 11.04,
+    "avg_normalized_pressure": 1.677,
+    "high_pressure_records": 511
+   },
+   {
+    "year": 2023,
+    "records": 1636,
+    "sum_of_monthly_snapshots_not_unique_patients": 8113956,
+    "avg_long_wait_pct": 12.51,
+    "avg_severe_delay_pct": 6.06,
+    "avg_normalized_pressure": 1.509,
+    "high_pressure_records": 232
+   },
+   {
+    "year": 2024,
+    "records": 1757,
+    "sum_of_monthly_snapshots_not_unique_patients": 8079876,
+    "avg_long_wait_pct": 10.37,
+    "avg_severe_delay_pct": 4.18,
+    "avg_normalized_pressure": 1.444,
+    "high_pressure_records": 123
+   },
+   {
+    "year": 2025,
+    "records": 1639,
+    "sum_of_monthly_snapshots_not_unique_patients": 7708213,
+    "avg_long_wait_pct": 10.82,
+    "avg_severe_delay_pct": 4.44,
+    "avg_normalized_pressure": 1.449,
+    "high_pressure_records": 112
+   }
+  ]
+ },
+ "eda_checks": {
+  "band_sum_neq_total_rows": 2435,
+  "band_sum_neq_total_pct": 21.68878596241204,
+  "band_diff_min": -2,
+  "band_diff_max": 2,
+  "band_absdiff_gt2_rows": 0,
+  "total_mean": 4878.725483210119,
+  "total_median": 1135.0,
+  "pressure_split_pct": {
+   "Medium": 50.04008194531041,
+   "Low": 25.01113387369734,
+   "High": 24.948784180992252
+  },
+  "galway_mean_total_per_record": 15870.67441860465,
+  "galway_records": 301,
+  "galway_monthly_sum_slope_per_calendar_month": 143.9458067544233,
+  "galway_monthly_sum_slope_per_observed_row": 144.34534887517546,
+  "galway_months_observed": 82
+ },
+ "pressure_summary": {
+  "definition": "band-weighted score (weights 1-4) divided by Total, rounded to 3 decimals",
+  "max_abs_stored_vs_recomputed": 0.000500000000000167,
+  "avg_pressure_by_year": {
+   "2019": 1.647,
+   "2020": 1.82,
+   "2021": 1.89,
+   "2022": 1.677,
+   "2023": 1.509,
+   "2024": 1.444,
+   "2025": 1.449
+  },
+  "pressure_level_counts_by_year": {
+   "2019": {
+    "Medium": 747,
+    "High": 433,
+    "Low": 364
+   },
+   "2020": {
+    "High": 662,
+    "Medium": 651,
+    "Low": 220
+   },
+   "2021": {
+    "High": 728,
+    "Medium": 568,
+    "Low": 187
+   },
+   "2022": {
+    "Medium": 771,
+    "High": 511,
+    "Low": 353
+   },
+   "2023": {
+    "Medium": 920,
+    "Low": 484,
+    "High": 232
+   },
+   "2024": {
+    "Medium": 1009,
+    "Low": 625,
+    "High": 123
+   },
+   "2025": {
+    "Medium": 952,
+    "Low": 575,
+    "High": 112
+   }
+  },
+  "rows_2025": 1639,
+  "avg_pressure_2025": 1.449,
+  "pressure_level_counts_2025": {
+   "Medium": 952,
+   "Low": 575,
+   "High": 112
+  }
+ },
+ "modelling_setup": {
+  "source": "Processed_OP_IPDC_by_Hospital.csv (canonical 11,227 x 28); feature_engineered CSV is its row-filtered derivative",
+  "cohorts": 174,
+  "reindexed_rows_incl_gap_months": 11757,
+  "gap_month_rows_created_by_reindex": 530,
+  "high_threshold_train_2019_2022_q75": 2.0944858220014284,
+  "low_threshold_train_2019_2022_q25": 1.3788103830766216,
+  "high_threshold_full_period_q75": 1.8938238279808046,
+  "split_by_feature_month": "train 2019-2022, validation 2023-2024, test 2025; target = high_state at t+3",
+  "framings": {
+   "a_current_state_persistence": [
+    "is_adult",
+    "is_op",
+    "month_sin",
+    "month_cos",
+    "grp_Children's Health Ireland",
+    "grp_Dublin Midlands Hospital Group",
+    "grp_Ireland East Hospital Group",
+    "grp_RCSI  Hospitals Group",
+    "grp_Saolta University Health Care Group",
+    "grp_South/South West Hospital Group",
+    "grp_University of Limerick Hospital Group",
+    "Normalized_Waiting_Pressure",
+    "Long_Wait_Rate",
+    "Severe_Delay_Rate",
+    "log_total",
+    "high_state",
+    "total_pct_change_1m",
+    "share_6-12 Months",
+    "share_12-18 Months",
+    "share_18 Months +",
+    "Normalized_Waiting_Pressure_lag1",
+    "Normalized_Waiting_Pressure_lag3",
+    "Normalized_Waiting_Pressure_roll3_prev",
+    "Long_Wait_Rate_lag1",
+    "Long_Wait_Rate_lag3",
+    "Long_Wait_Rate_roll3_prev",
+    "Severe_Delay_Rate_lag1",
+    "Severe_Delay_Rate_lag3",
+    "Severe_Delay_Rate_roll3_prev",
+    "log_total_lag1",
+    "log_total_lag3",
+    "log_total_roll3_prev"
+   ],
+   "b_strict_lag_only": [
+    "is_adult",
+    "is_op",
+    "month_sin",
+    "month_cos",
+    "grp_Children's Health Ireland",
+    "grp_Dublin Midlands Hospital Group",
+    "grp_Ireland East Hospital Group",
+    "grp_RCSI  Hospitals Group",
+    "grp_Saolta University Health Care Group",
+    "grp_South/South West Hospital Group",
+    "grp_University of Limerick Hospital Group",
+    "Normalized_Waiting_Pressure_lag1",
+    "Normalized_Waiting_Pressure_lag3",
+    "Normalized_Waiting_Pressure_roll3_prev",
+    "Long_Wait_Rate_lag1",
+    "Long_Wait_Rate_lag3",
+    "Long_Wait_Rate_roll3_prev",
+    "Severe_Delay_Rate_lag1",
+    "Severe_Delay_Rate_lag3",
+    "Severe_Delay_Rate_roll3_prev",
+    "log_total_lag1",
+    "log_total_lag3",
+    "log_total_roll3_prev"
+   ]
+  }
+ },
+ "modelling_results": {
+  "a_current_state_persistence": {
+   "split_sizes": {
+    "train_2019_2022": {
+     "n": 5650,
+     "target_prevalence": 0.2479646017699115
+    },
+    "validation_2023_2024": {
+     "n": 3356,
+     "target_prevalence": 0.021454112038140644
+    },
+    "test_2025": {
+     "n": 1169,
+     "target_prevalence": 0.028229255774165955
+    }
+   },
+   "models": {
+    "logistic_regression": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.5739130434782609,
+       "precision": 0.4177215189873418,
+       "recall": 0.9166666666666666,
+       "confusion_tn_fp_fn_tp": [
+        3192,
+        92,
+        6,
+        66
+       ],
+       "roc_auc": 0.9597459060766004,
+       "pr_auc": 0.8658001583549083
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.7654320987654321,
+       "precision": 0.6458333333333334,
+       "recall": 0.9393939393939394,
+       "confusion_tn_fp_fn_tp": [
+        1119,
+        17,
+        2,
+        31
+       ],
+       "roc_auc": 0.9969857020913359,
+       "pr_auc": 0.9166078399917378
+      }
+     }
+    },
+    "random_forest": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.7272727272727273,
+       "precision": 0.6153846153846154,
+       "recall": 0.8888888888888888,
+       "confusion_tn_fp_fn_tp": [
+        3244,
+        40,
+        8,
+        64
+       ],
+       "roc_auc": 0.9902346393287319,
+       "pr_auc": 0.8917930494469144
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.8955223880597015,
+       "precision": 0.8823529411764706,
+       "recall": 0.9090909090909091,
+       "confusion_tn_fp_fn_tp": [
+        1132,
+        4,
+        3,
+        30
+       ],
+       "roc_auc": 0.9990930431071277,
+       "pr_auc": 0.9693374856822303
+      }
+     }
+    },
+    "xgboost": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.7134502923976608,
+       "precision": 0.6161616161616161,
+       "recall": 0.8472222222222222,
+       "confusion_tn_fp_fn_tp": [
+        3246,
+        38,
+        11,
+        61
+       ],
+       "roc_auc": 0.9850030450669914,
+       "pr_auc": 0.8722626422623032
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.8571428571428571,
+       "precision": 0.8108108108108109,
+       "recall": 0.9090909090909091,
+       "confusion_tn_fp_fn_tp": [
+        1129,
+        7,
+        3,
+        30
+       ],
+       "roc_auc": 0.9986128894579598,
+       "pr_auc": 0.9568739896095444
+      }
+     }
+    },
+    "lightgbm": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.65,
+       "precision": 0.5078125,
+       "recall": 0.9027777777777778,
+       "confusion_tn_fp_fn_tp": [
+        3221,
+        63,
+        7,
+        65
+       ],
+       "roc_auc": 0.9813954865340371,
+       "pr_auc": 0.8758611240651496
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.8354430379746836,
+       "precision": 0.717391304347826,
+       "recall": 1.0,
+       "confusion_tn_fp_fn_tp": [
+        1123,
+        13,
+        0,
+        33
+       ],
+       "roc_auc": 0.9986395646606914,
+       "pr_auc": 0.9572595663121666
+      }
+     }
+    }
+   },
+   "baselines": {
+    "persistence_current_high": {
+     "validation_2023_2024": {
+      "n": 3356,
+      "prevalence": 0.021454112038140644,
+      "f1": 0.7590361445783133,
+      "precision": 0.6702127659574468,
+      "recall": 0.875,
+      "confusion_tn_fp_fn_tp": [
+       3253,
+       31,
+       9,
+       63
+      ]
+     },
+     "test_2025": {
+      "n": 1169,
+      "prevalence": 0.028229255774165955,
+      "f1": 0.8135593220338984,
+      "precision": 0.9230769230769231,
+      "recall": 0.7272727272727273,
+      "confusion_tn_fp_fn_tp": [
+       1134,
+       2,
+       9,
+       24
+      ]
+     }
+    },
+    "rule_severe_delay_rate_gt_15pct": {
+     "validation_2023_2024": {
+      "n": 3356,
+      "prevalence": 0.021454112038140644,
+      "f1": 0.3069306930693069,
+      "precision": 0.18674698795180722,
+      "recall": 0.8611111111111112,
+      "confusion_tn_fp_fn_tp": [
+       3014,
+       270,
+       10,
+       62
+      ]
+     },
+     "test_2025": {
+      "n": 1169,
+      "prevalence": 0.028229255774165955,
+      "f1": 0.575,
+      "precision": 0.48936170212765956,
+      "recall": 0.696969696969697,
+      "confusion_tn_fp_fn_tp": [
+       1112,
+       24,
+       10,
+       23
+      ]
+     }
+    },
+    "always_not_high": {
+     "validation_2023_2024": {
+      "n": 3356,
+      "prevalence": 0.021454112038140644,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_tn_fp_fn_tp": [
+       3284,
+       0,
+       72,
+       0
+      ]
+     },
+     "test_2025": {
+      "n": 1169,
+      "prevalence": 0.028229255774165955,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_tn_fp_fn_tp": [
+       1136,
+       0,
+       33,
+       0
+      ]
+     }
+    }
+   },
+   "xgboost_recall_target_threshold": {
+    "threshold_chosen_on_train_oof_only": 0.963153235912323,
+    "train_oof_at_threshold": {
+     "n": 2993,
+     "prevalence": 0.2352155028399599,
+     "f1": 0.8375394321766562,
+     "precision": 0.9414893617021277,
+     "recall": 0.7542613636363636,
+     "confusion_tn_fp_fn_tp": [
+      2256,
+      33,
+      173,
+      531
+     ],
+     "roc_auc": 0.9842471652964772,
+     "pr_auc": 0.9510647352978969
+    },
+    "validation_2023_2024": {
+     "n": 3356,
+     "prevalence": 0.021454112038140644,
+     "f1": 0.8253968253968254,
+     "precision": 0.9629629629629629,
+     "recall": 0.7222222222222222,
+     "confusion_tn_fp_fn_tp": [
+      3282,
+      2,
+      20,
+      52
+     ],
+     "roc_auc": 0.9850030450669914,
+     "pr_auc": 0.8722626422623032
+    },
+    "test_2025": {
+     "n": 1169,
+     "prevalence": 0.028229255774165955,
+     "f1": 0.5957446808510638,
+     "precision": 1.0,
+     "recall": 0.42424242424242425,
+     "confusion_tn_fp_fn_tp": [
+      1136,
+      0,
+      19,
+      14
+     ],
+     "roc_auc": 0.9986128894579598,
+     "pr_auc": 0.9568739896095444
+    }
+   }
+  },
+  "b_strict_lag_only": {
+   "split_sizes": {
+    "train_2019_2022": {
+     "n": 5650,
+     "target_prevalence": 0.2479646017699115
+    },
+    "validation_2023_2024": {
+     "n": 3356,
+     "target_prevalence": 0.021454112038140644
+    },
+    "test_2025": {
+     "n": 1169,
+     "target_prevalence": 0.028229255774165955
+    }
+   },
+   "models": {
+    "logistic_regression": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.4217252396166134,
+       "precision": 0.27385892116182575,
+       "recall": 0.9166666666666666,
+       "confusion_tn_fp_fn_tp": [
+        3109,
+        175,
+        6,
+        66
+       ],
+       "roc_auc": 0.9616702192448234,
+       "pr_auc": 0.7530080309704232
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.6875,
+       "precision": 0.5238095238095238,
+       "recall": 1.0,
+       "confusion_tn_fp_fn_tp": [
+        1106,
+        30,
+        0,
+        33
+       ],
+       "roc_auc": 0.9969590268886044,
+       "pr_auc": 0.9207912358399897
+      }
+     }
+    },
+    "random_forest": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.656084656084656,
+       "precision": 0.5299145299145299,
+       "recall": 0.8611111111111112,
+       "confusion_tn_fp_fn_tp": [
+        3229,
+        55,
+        10,
+        62
+       ],
+       "roc_auc": 0.9867201245094058,
+       "pr_auc": 0.8625743174991151
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.7887323943661971,
+       "precision": 0.7368421052631579,
+       "recall": 0.8484848484848485,
+       "confusion_tn_fp_fn_tp": [
+        1126,
+        10,
+        5,
+        28
+       ],
+       "roc_auc": 0.9975992317541613,
+       "pr_auc": 0.927129597925066
+      }
+     }
+    },
+    "xgboost": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.6703296703296703,
+       "precision": 0.5545454545454546,
+       "recall": 0.8472222222222222,
+       "confusion_tn_fp_fn_tp": [
+        3235,
+        49,
+        11,
+        61
+       ],
+       "roc_auc": 0.982850351874408,
+       "pr_auc": 0.8574330727914012
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.8493150684931506,
+       "precision": 0.775,
+       "recall": 0.9393939393939394,
+       "confusion_tn_fp_fn_tp": [
+        1127,
+        9,
+        2,
+        31
+       ],
+       "roc_auc": 0.9985061886470337,
+       "pr_auc": 0.9601868782446807
+      }
+     }
+    },
+    "lightgbm": {
+     "validation_2023_2024": {
+      "threshold_0.5": {
+       "n": 3356,
+       "prevalence": 0.021454112038140644,
+       "f1": 0.5517241379310345,
+       "precision": 0.4,
+       "recall": 0.8888888888888888,
+       "confusion_tn_fp_fn_tp": [
+        3188,
+        96,
+        8,
+        64
+       ],
+       "roc_auc": 0.9762653945053458,
+       "pr_auc": 0.8546752890843323
+      }
+     },
+     "test_2025": {
+      "threshold_0.5": {
+       "n": 1169,
+       "prevalence": 0.028229255774165955,
+       "f1": 0.8,
+       "precision": 0.6808510638297872,
+       "recall": 0.9696969696969697,
+       "confusion_tn_fp_fn_tp": [
+        1121,
+        15,
+        1,
+        32
+       ],
+       "roc_auc": 0.9986128894579598,
+       "pr_auc": 0.9573022664865947
+      }
+     }
+    }
+   },
+   "baselines": {
+    "persistence_current_high": {
+     "validation_2023_2024": {
+      "n": 3356,
+      "prevalence": 0.021454112038140644,
+      "f1": 0.7590361445783133,
+      "precision": 0.6702127659574468,
+      "recall": 0.875,
+      "confusion_tn_fp_fn_tp": [
+       3253,
+       31,
+       9,
+       63
+      ]
+     },
+     "test_2025": {
+      "n": 1169,
+      "prevalence": 0.028229255774165955,
+      "f1": 0.8135593220338984,
+      "precision": 0.9230769230769231,
+      "recall": 0.7272727272727273,
+      "confusion_tn_fp_fn_tp": [
+       1134,
+       2,
+       9,
+       24
+      ]
+     }
+    },
+    "rule_severe_delay_rate_gt_15pct": {
+     "validation_2023_2024": {
+      "n": 3356,
+      "prevalence": 0.021454112038140644,
+      "f1": 0.3069306930693069,
+      "precision": 0.18674698795180722,
+      "recall": 0.8611111111111112,
+      "confusion_tn_fp_fn_tp": [
+       3014,
+       270,
+       10,
+       62
+      ]
+     },
+     "test_2025": {
+      "n": 1169,
+      "prevalence": 0.028229255774165955,
+      "f1": 0.575,
+      "precision": 0.48936170212765956,
+      "recall": 0.696969696969697,
+      "confusion_tn_fp_fn_tp": [
+       1112,
+       24,
+       10,
+       23
+      ]
+     }
+    },
+    "always_not_high": {
+     "validation_2023_2024": {
+      "n": 3356,
+      "prevalence": 0.021454112038140644,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_tn_fp_fn_tp": [
+       3284,
+       0,
+       72,
+       0
+      ]
+     },
+     "test_2025": {
+      "n": 1169,
+      "prevalence": 0.028229255774165955,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_tn_fp_fn_tp": [
+       1136,
+       0,
+       33,
+       0
+      ]
+     }
+    }
+   },
+   "xgboost_recall_target_threshold": {
+    "threshold_chosen_on_train_oof_only": 0.9619546853171452,
+    "train_oof_at_threshold": {
+     "n": 2993,
+     "prevalence": 0.2352155028399599,
+     "f1": 0.8252730109204368,
+     "precision": 0.9152249134948097,
+     "recall": 0.7514204545454546,
+     "confusion_tn_fp_fn_tp": [
+      2240,
+      49,
+      175,
+      529
+     ],
+     "roc_auc": 0.9762903858374041,
+     "pr_auc": 0.9329911229144884
+    },
+    "validation_2023_2024": {
+     "n": 3356,
+     "prevalence": 0.021454112038140644,
+     "f1": 0.6846846846846847,
+     "precision": 0.9743589743589743,
+     "recall": 0.5277777777777778,
+     "confusion_tn_fp_fn_tp": [
+      3283,
+      1,
+      34,
+      38
+     ],
+     "roc_auc": 0.982850351874408,
+     "pr_auc": 0.8574330727914012
+    },
+    "test_2025": {
+     "n": 1169,
+     "prevalence": 0.028229255774165955,
+     "f1": 0.625,
+     "precision": 1.0,
+     "recall": 0.45454545454545453,
+     "confusion_tn_fp_fn_tp": [
+      1136,
+      0,
+      18,
+      15
+     ],
+     "roc_auc": 0.9985061886470337,
+     "pr_auc": 0.9601868782446807
+    }
+   }
+  }
+ }
+}
